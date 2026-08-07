@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<UseWindowsForms>true</UseWindowsForms>
+		<PlatformTarget>AnyCPU</PlatformTarget>  
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<RootNamespace>CapaEntidad</RootNamespace>
+		<AssemblyName>CapaEntidad</AssemblyName>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+		<!-- si tienes Properties/AssemblyInfo.cs -->
+	</PropertyGroup>
+	<ItemGroup>
+	  <PackageReference Include="Konscious.Security.Cryptography.Argon2" Version="1.3.1" />
+	  <PackageReference Include="Microsoft.CodeAnalysis.NetAnalyzers" Version="10.0.102">
+	    <PrivateAssets>all</PrivateAssets>
+	    <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+	  </PackageReference>
+	  <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.2" />
+	</ItemGroup>
+
+	<!-- Normalmente no necesitas paquetes aquí -->
+</Project>
