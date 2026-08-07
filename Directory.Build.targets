@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup Condition="'$(BuildingSolutionFile)' == 'true'">
+    <!-- Use the solution build manager's IDE-style project-reference path. -->
+    <BuildingInsideVisualStudio>true</BuildingInsideVisualStudio>
+  </PropertyGroup>
+</Project>

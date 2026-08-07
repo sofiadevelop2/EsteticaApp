@@ -1,0 +1,6 @@
+{
+    "chatgpt.openOnStartup": true,
+    "dotrush.roslyn.projectOrSolutionFiles": [
+        "c:\\Users\\Usuario\\AMELIA\\CapaPresentacion\\amelia.sln"
+    ]
+}

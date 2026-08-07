@@ -1,0 +1,14 @@
+﻿<Project>
+  <PropertyGroup>
+    <!-- Dejar que SDK genere atributos de ensamblado -->
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+
+    <!-- Metadata común (ajustar según corresponda) -->
+    <Company>MiEmpresa</Company>
+    <Product>MiProducto</Product>
+    <Authors>MiNombre</Authors>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+  </PropertyGroup>
+</Project>

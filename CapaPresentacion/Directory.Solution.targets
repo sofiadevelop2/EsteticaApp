@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Keep the same TFM workaround at the end of solution evaluation. -->
+    <BuildInParallel>false</BuildInParallel>
+    <UseAttributeForTargetFrameworkInfoPropertyNames>false</UseAttributeForTargetFrameworkInfoPropertyNames>
+  </PropertyGroup>
+</Project>

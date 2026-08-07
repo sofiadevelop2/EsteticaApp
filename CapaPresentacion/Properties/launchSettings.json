@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "CapaPresentacion": {
+      "commandName": "Project",
+      "sqlDebugging": true
+    }
+  }
+}

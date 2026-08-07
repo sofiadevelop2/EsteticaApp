@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <!-- Work around MSBuild 10 SDK issue with project-reference framework info evaluation -->
+    <UseAttributeForTargetFrameworkInfoPropertyNames>false</UseAttributeForTargetFrameworkInfoPropertyNames>
+    <!-- Keep project-reference builds serialized so the solution build stays deterministic -->
+    <BuildInParallel>false</BuildInParallel>
+    <!-- Keep generated outputs out of SDK default item globs across the repo. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);**\bin\**;**\obj\**;**\artifacts\**</DefaultItemExcludes>
+    <!-- Disable treating warnings as errors -->
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/CapaPresentacion/">
+    <Project Path="CapaPresentacion/CapaPresentacionUI/CapaPresentacionUI.csproj" />
+  </Folder>
+  <Project Path="CapaDeDatos/CapaDeDatos.csproj" />
+  <Project Path="CapaDeNegocio/CapaDeNegocio.csproj" />
+  <Project Path="CapaEntidad/CapaEntidad.csproj" />
+  <Project Path="GenerateAdminHash/GenerateAdminHash.csproj" />
+</Solution>
