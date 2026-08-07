@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  PLANTILLA DE CONFIGURACIÓN — NO contiene valores reales.
+
+  Para configurar el entorno local:
+  1. Copiar este archivo como App.config (mismo directorio)
+  2. Completar los valores marcados con TU_*
+  3. App.config está en .gitignore y nunca debe commitearse
+
+  Para obtener una App Password de Gmail:
+  Google Account → Seguridad → Verificación en dos pasos → Contraseñas de aplicaciones
+-->
+<configuration>
+  <appSettings>
+    <add key="Smtp.Host" value="smtp.gmail.com" />
+    <add key="Smtp.Port" value="587" />
+
+    <add key="Smtp.User" value="TU_EMAIL_AQUI" />
+
+    <add key="Smtp.Pass" value="TU_APP_PASSWORD_AQUI" />
+
+    <add key="Smtp.From" value="TU_EMAIL_REMITENTE_AQUI" />
+  </appSettings>
+</configuration>

@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Bunifu.UI.WinForms" Version="9.1.0" />
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <PackageReference Include="CuoreUI.Winforms" Version="2026.1.16" />
+    <PackageReference Include="Cyotek.Windows.Forms.ColorPicker" Version="2.0.0-beta.7" />
+    <PackageReference Include="Guna.UI2.WinForms" Version="2.0.4.7" />
+    <PackageReference Include="Krypton.Docking" Version="100.26.1.19" />
+    <PackageReference Include="Krypton.Navigator" Version="100.26.1.19" />
+    <PackageReference Include="Krypton.Ribbon" Version="100.26.1.19" />
+    <PackageReference Include="Krypton.Toolkit" Version="100.26.1.19" />
+    <PackageReference Include="kulykaldr.HTMLToQPDF" Version="2.0.8" />
+    <PackageReference Include="Microsoft.VisualBasic" Version="10.3.0" />
+    <PackageReference Include="OpenAI" Version="2.10.0" />
+    <PackageReference Include="QRCoder" Version="1.8.0" />
+    <PackageReference Include="ReaLTaiizor" Version="3.8.1.5" />
+    <PackageReference Include="Ububox.G2Crack" Version="2.0.4.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\CapaDeDatos\CapaDeDatos.csproj" />
+    <ProjectReference Include="..\..\CapaDeNegocio\CapaDeNegocio.csproj" />
+    <ProjectReference Include="..\..\CapaEntidad\CapaEntidad.csproj" />
+  </ItemGroup>
+
+</Project>
