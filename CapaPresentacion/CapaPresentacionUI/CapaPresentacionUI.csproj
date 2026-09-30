@@ -21,7 +21,6 @@
     <PackageReference Include="Krypton.Toolkit" Version="100.26.1.19" />
     <PackageReference Include="kulykaldr.HTMLToQPDF" Version="2.0.8" />
     <PackageReference Include="Microsoft.VisualBasic" Version="10.3.0" />
-    <PackageReference Include="OpenAI" Version="2.10.0" />
     <PackageReference Include="QRCoder" Version="1.8.0" />
     <PackageReference Include="ReaLTaiizor" Version="3.8.1.5" />
     <PackageReference Include="Ububox.G2Crack" Version="2.0.4.6" />

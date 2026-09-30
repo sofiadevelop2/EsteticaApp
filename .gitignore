@@ -366,11 +366,7 @@ FodyWeavers.xsd
 App.config
 *.secrets.config
 
-# Kilo Code — carpeta de trabajo de agentes (no forma parte del proyecto)
-.kilo/
 # Build/log artifacts
 build_output.txt
 ersUsuarioAMELIACapaPresentacionCapaPresentacionUI
 
-# Config local de Claude Code
-.claude/
