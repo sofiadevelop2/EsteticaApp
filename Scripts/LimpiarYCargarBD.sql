@@ -209,4 +209,3 @@ SET IDENTITY_INSERT ProfessionalSchedules OFF;
 GO
 
 PRINT 'Base de datos limpiada y cargada exitosamente';
-PRINT 'Usuario: admin / Password: REMOVIDO';
