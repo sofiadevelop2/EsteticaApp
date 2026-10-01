@@ -369,4 +369,10 @@ App.config
 # Build/log artifacts
 build_output.txt
 ersUsuarioAMELIACapaPresentacionCapaPresentacionUI
+.claude/
+.agents/
+.cursor/
+CLAUDE.md
+AGENTS.md
+.github/copilot-instructions.md
 
