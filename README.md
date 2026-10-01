@@ -2,8 +2,8 @@
 
 Sistema de gestión de escritorio desarrollado para administrar operaciones comerciales, atención, turnos, clientes, productos, caja, reportes y procesos internos desde una interfaz moderna y centralizada.
 
-> Este repositorio se publica únicamente como presentación técnica del proyecto.  
-> El código fuente, la base de datos completa y la lógica de negocio propietaria no están disponibles públicamente.
+> Este repositorio contiene el código fuente y los scripts de base de datos del proyecto para su revisión técnica.  
+> Las credenciales reales, los datos de clientes y la configuración local no forman parte del repositorio.
 
 ## Objetivo
 
