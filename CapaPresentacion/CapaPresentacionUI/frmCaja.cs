@@ -429,9 +429,11 @@ namespace CapaPresentacionUI
             var movs    = (await _cajaService.GetMovementsBySessionAsync(_sesionActual.SessionId)).ToList();
             var activos = movs.Where(m => !m.IsCancelled).ToList();
 
-            decimal ventas  = activos.Where(m => m.Type == MovementType.Ingreso).Sum(m => m.Amount);
-            decimal egresos = activos.Where(m => m.Type == MovementType.Egreso).Sum(m => m.Amount);
-            decimal enCaja  = _sesionActual.InitialBalance + ventas - egresos;
+            decimal ingresos = activos.Where(m => m.Type == MovementType.Ingreso).Sum(m => m.Amount);
+            decimal ventas   = activos.Where(m => m.Type == MovementType.Ingreso
+                                           && m.ReferenceType == CashReferenceType.Venta).Sum(m => m.Amount);
+            decimal egresos  = activos.Where(m => m.Type == MovementType.Egreso).Sum(m => m.Amount);
+            decimal enCaja   = _sesionActual.InitialBalance + ingresos - egresos;
 
             lblVentasVal.Text = ventas.ToString("C2");
             lblEnCajaVal.Text = enCaja.ToString("C2");

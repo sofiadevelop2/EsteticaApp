@@ -138,6 +138,12 @@ namespace CapaDeDatos
                 .HasIndex(u => u.Username)
                 .IsUnique();
 
+            // Largos iguales a los de la BD de producción (database_schema.sql):
+            // sin esto, una BD nueva crea estas columnas como nvarchar(max) y no se pueden indexar.
+            modelBuilder.Entity<User>().Property(u => u.DNI).HasMaxLength(20);
+            modelBuilder.Entity<User>().Property(u => u.Email).HasMaxLength(150);
+            modelBuilder.Entity<Client>().Property(c => c.DNI).HasMaxLength(20);
+
             modelBuilder.Entity<CashRegisterSession>()
                 .ToTable("CashRegisterSessions");
 

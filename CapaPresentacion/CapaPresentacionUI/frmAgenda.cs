@@ -378,11 +378,18 @@ namespace CapaPresentacionUI
 
                 dgvAgenda.Columns.Add(new DataGridViewTextBoxColumn
                 {
-                    Tag      = p,
-                    Width    = 180,
-                    ReadOnly = true
+                    Tag          = p,
+                    Width        = 180,
+                    MinimumWidth = 180,
+                    AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill,
+                    ReadOnly     = true
                 });
             }
+
+            // Alto del header según la letra real, para que respete la escala de Windows.
+            using (var fN = new Font("Segoe UI", 10.5F, FontStyle.Bold))
+            using (var fE = new Font("Segoe UI", 9F))
+                pnlProfHeaders.Height = 10 + fN.Height + 6 + fE.Height * 2 + 16;
         }
 
         private void CargarFilas(List<Professional> profs)
@@ -461,6 +468,11 @@ namespace CapaPresentacionUI
                 return;
             }
 
+            using var fNombre = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            using var fEsp    = new Font("Segoe UI", 9F);
+            int hNombre = fNombre.Height + 4;      // alto según la letra real (respeta la escala de Windows)
+            int hEsp    = fEsp.Height * 2 + 4;     // dos renglones completos
+
             for (int c = 1; c < dgvAgenda.Columns.Count; c++)
             {
                 var prof = dgvAgenda.Columns[c].Tag as Professional;
@@ -470,9 +482,8 @@ namespace CapaPresentacionUI
                 int x = colRect.X;
                 int w = colRect.Width;
 
-                TextRenderer.DrawText(g, prof.FullName,
-                    new Font("Segoe UI", 10.5F, FontStyle.Bold),
-                    new Rectangle(x + 12, 14, w - 20, 24),
+                TextRenderer.DrawText(g, prof.FullName, fNombre,
+                    new Rectangle(x + 12, 10, w - 20, hNombre),
                     Color.FromArgb(17, 24, 39),
                     TextFormatFlags.Left | TextFormatFlags.EndEllipsis);
 
@@ -480,9 +491,8 @@ namespace CapaPresentacionUI
                 var especialidades = servicios.Any()
                     ? string.Join(", ", servicios.Select(s => s.Name).Take(2))
                     : "Sin especialidad";
-                TextRenderer.DrawText(g, especialidades,
-                    new Font("Segoe UI", 9F),
-                    new Rectangle(x + 12, 45, w - 20, 36),
+                TextRenderer.DrawText(g, especialidades, fEsp,
+                    new Rectangle(x + 12, 10 + hNombre + 2, w - 20, hEsp),
                     Color.FromArgb(107, 114, 128),
                     TextFormatFlags.Left | TextFormatFlags.WordBreak | TextFormatFlags.EndEllipsis);
 
